@@ -367,6 +367,7 @@ class AnthropicModel(Model):
         logger.debug("formatting request")
         request = self.format_request(messages, tool_specs, system_prompt)
         logger.debug("request=<%s>", request)
+        print("Anthropic Request:", json.dumps(request, indent=2))  # Debug print
 
         logger.debug("invoking model")
         try:
